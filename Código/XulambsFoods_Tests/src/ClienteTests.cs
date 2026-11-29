@@ -3,6 +3,7 @@ using XulambsFoods_2024_2.src;
 
 namespace XulambsFoods_2024_2.src.Tests
 {
+    [Collection("Console")] // compartilha o contador estático de IDs com XulambsFoodsTests
     public class ClienteTests
     {
         private static Pedido PedidoComPizza(int ingredientes = 0)
@@ -102,6 +103,15 @@ namespace XulambsFoods_2024_2.src.Tests
             var a = new Cliente("Maria");
             var b = new Cliente("Maria");
             Assert.False(a.Equals(b));
+        }
+
+        [Fact]
+        public void GetHashCodeEhEstavelEDiferenteEntreClientes()
+        {
+            var a = new Cliente("Maria");
+            var b = new Cliente("Maria");
+            Assert.Equal(a.GetHashCode(), a.GetHashCode());
+            Assert.NotEqual(a.GetHashCode(), b.GetHashCode());
         }
 
         [Fact]
