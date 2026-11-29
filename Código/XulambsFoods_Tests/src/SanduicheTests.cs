@@ -35,5 +35,44 @@ namespace XulambsFoods_2024_2.src.Tests {
             Assert.True(nota.Contains("0 ingredientes") && 
                           (nota.Contains("15,00")));
         }
+
+
+        [Fact]
+        public void QuantidadeNegativaDeAdicionais()
+        {
+            int quantidade = sanduiche.AdicionarIngredientes(-2);
+
+            Assert.Equal(0, quantidade);
+            Assert.Equal(15d, sanduiche.ValorFinal());
+        }
+
+        [Fact]
+        public void QuantidadeAcimaDoLimite()
+        {
+            int quantidade = sanduiche.AdicionarIngredientes(6);
+
+            Assert.Equal(0, quantidade);
+            Assert.Equal(15d, sanduiche.ValorFinal());
+        }
+
+        [Fact]
+        public void NotaDeCompraComCombo()
+        {
+            sanduiche = new Sanduiche(true);
+
+            string nota = sanduiche.NotaDeCompra();
+
+            Assert.Contains("Combo com fritas", nota);
+            Assert.Contains("VALOR A PAGAR", nota);
+        }
+
+        [Fact]
+        public void ValorFinalSemAdicionais()
+        {
+            Assert.Equal(15d, sanduiche.ValorFinal());
+        }
+
+
+
     }
 }
