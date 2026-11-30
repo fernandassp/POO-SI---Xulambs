@@ -290,19 +290,19 @@ var assemblies = [
   {
     "name": "XulambsFoods",
     "classes": [
-      { "name": "XulambsFoods_2024_2.src.BaseDados\u003CT\u003E", "rp": "XulambsFoods_BaseDados_1.html", "cl": 32, "ucl": 11, "cal": 43, "tl": 73, "cb": 4, "tb": 6, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "XulambsFoods_2024_2.src.Cliente", "rp": "XulambsFoods_Cliente.html", "cl": 0, "ucl": 42, "cal": 42, "tl": 75, "cb": 0, "tb": 6, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "XulambsFoods_2024_2.src.Comida", "rp": "XulambsFoods_Comida.html", "cl": 30, "ucl": 0, "cal": 30, "tl": 91, "cb": 4, "tb": 6, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "XulambsFoods_2024_2.src.ComparadorDeGastos", "rp": "XulambsFoods_ComparadorDeGastos.html", "cl": 0, "ucl": 3, "cal": 3, "tl": 13, "cb": 0, "tb": 2, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "XulambsFoods_2024_2.src.Ordenador\u003CT\u003E", "rp": "XulambsFoods_Ordenador_1.html", "cl": 29, "ucl": 9, "cal": 38, "tl": 58, "cb": 5, "tb": 6, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "XulambsFoods_2024_2.src.BaseDados\u003CT\u003E", "rp": "XulambsFoods_BaseDados_1.html", "cl": 43, "ucl": 0, "cal": 43, "tl": 73, "cb": 6, "tb": 6, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "XulambsFoods_2024_2.src.Cliente", "rp": "XulambsFoods_Cliente.html", "cl": 42, "ucl": 0, "cal": 42, "tl": 75, "cb": 6, "tb": 6, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "XulambsFoods_2024_2.src.Comida", "rp": "XulambsFoods_Comida.html", "cl": 30, "ucl": 0, "cal": 30, "tl": 91, "cb": 5, "tb": 6, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "XulambsFoods_2024_2.src.ComparadorDeGastos", "rp": "XulambsFoods_ComparadorDeGastos.html", "cl": 3, "ucl": 0, "cal": 3, "tl": 13, "cb": 2, "tb": 2, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "XulambsFoods_2024_2.src.Ordenador\u003CT\u003E", "rp": "XulambsFoods_Ordenador_1.html", "cl": 38, "ucl": 0, "cal": 38, "tl": 58, "cb": 6, "tb": 6, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "XulambsFoods_2024_2.src.Pedido", "rp": "XulambsFoods_Pedido.html", "cl": 67, "ucl": 0, "cal": 67, "tl": 141, "cb": 13, "tb": 14, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "XulambsFoods_2024_2.src.PedidoEntrega", "rp": "XulambsFoods_PedidoEntrega.html", "cl": 33, "ucl": 1, "cal": 34, "tl": 63, "cb": 6, "tb": 8, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "XulambsFoods_2024_2.src.PedidoLocal", "rp": "XulambsFoods_PedidoLocal.html", "cl": 21, "ucl": 3, "cal": 24, "tl": 70, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "XulambsFoods_2024_2.src.PedidoLotadoException", "rp": "XulambsFoods_PedidoLotadoException.html", "cl": 0, "ucl": 4, "cal": 4, "tl": 19, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "XulambsFoods_2024_2.src.PedidoXulambs", "rp": "XulambsFoods_PedidoXulambs.html", "cl": 0, "ucl": 66, "cal": 66, "tl": 146, "cb": 0, "tb": 18, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "XulambsFoods_2024_2.src.PedidoEntrega", "rp": "XulambsFoods_PedidoEntrega.html", "cl": 43, "ucl": 0, "cal": 43, "tl": 65, "cb": 12, "tb": 12, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "XulambsFoods_2024_2.src.PedidoLocal", "rp": "XulambsFoods_PedidoLocal.html", "cl": 24, "ucl": 0, "cal": 24, "tl": 70, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "XulambsFoods_2024_2.src.PedidoLotadoException", "rp": "XulambsFoods_PedidoLotadoException.html", "cl": 4, "ucl": 0, "cal": 4, "tl": 19, "cb": 0, "tb": 0, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "XulambsFoods_2024_2.src.PedidoXulambs", "rp": "XulambsFoods_PedidoXulambs.html", "cl": 66, "ucl": 0, "cal": 66, "tl": 146, "cb": 18, "tb": 18, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
       { "name": "XulambsFoods_2024_2.src.Pizza", "rp": "XulambsFoods_Pizza.html", "cl": 24, "ucl": 0, "cal": 24, "tl": 101, "cb": 2, "tb": 2, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "XulambsFoods_2024_2.src.Sanduiche", "rp": "XulambsFoods_Sanduiche.html", "cl": 17, "ucl": 11, "cal": 28, "tl": 74, "cb": 3, "tb": 4, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
-      { "name": "XulambsFoods_2024_2.src.XulambsFoods", "rp": "XulambsFoods_XulambsFoods.html", "cl": 0, "ucl": 248, "cal": 248, "tl": 373, "cb": 0, "tb": 42, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "XulambsFoods_2024_2.src.Sanduiche", "rp": "XulambsFoods_Sanduiche.html", "cl": 28, "ucl": 0, "cal": 28, "tl": 74, "cb": 4, "tb": 4, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
+      { "name": "XulambsFoods_2024_2.src.XulambsFoods", "rp": "XulambsFoods_XulambsFoods.html", "cl": 93, "ucl": 155, "cal": 248, "tl": 373, "cb": 18, "tb": 42, "cm": 0, "fcm": 0, "tm": 0, "lch": [], "bch": [], "mch": [], "mfch": [], "hc": [], "metrics": { } },
     ]},
 ];
 
@@ -321,18 +321,6 @@ var riskHotspots = [
     "metrics": [
       { "value": 272, "exceeded": true },
       { "value": 16, "exceeded": true },
-    ]},
-  {
-    "assembly": "XulambsFoods", "class": "XulambsFoods_2024_2.src.XulambsFoods", "reportPath": "XulambsFoods_XulambsFoods.html", "methodName": "gerarPedidos()", "methodShortName": "gerarPedidos()", "fileIndex": 0, "line": 187,
-    "metrics": [
-      { "value": 156, "exceeded": true },
-      { "value": 12, "exceeded": false },
-    ]},
-  {
-    "assembly": "XulambsFoods", "class": "XulambsFoods_2024_2.src.PedidoXulambs", "reportPath": "XulambsFoods_PedidoXulambs.html", "methodName": "ValorTaxa()", "methodShortName": "ValorTaxa()", "fileIndex": 0, "line": 68,
-    "metrics": [
-      { "value": 42, "exceeded": true },
-      { "value": 6, "exceeded": false },
     ]},
 ];
 
